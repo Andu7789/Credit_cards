@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: #0f172a;
+  color: #e2e8f0;
+}
+
+.card-gradient-1 { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+.card-gradient-2 { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }
+.card-gradient-3 { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); }
+.card-gradient-4 { background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); }
+.card-gradient-5 { background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); }
+.card-gradient-6 { background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%); }
+.card-gradient-7 { background: linear-gradient(135deg, #ff8008 0%, #ffc837 100%); }
+.card-gradient-8 { background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%); }
+
+.scrollbar-thin::-webkit-scrollbar { width: 4px; }
+.scrollbar-thin::-webkit-scrollbar-track { background: #1e293b; }
+.scrollbar-thin::-webkit-scrollbar-thumb { background: #475569; border-radius: 2px; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeIn { animation: fadeIn 0.2s ease-out; }
